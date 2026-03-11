@@ -252,15 +252,9 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 📬 Contact
 Synapse Innovation Team
 
-Email: innovation@synapse-suite.health
+Email: tesdem@gmail.com
 
-Website: www.synapse-suite.health
+Twitter: @T_Demissie
 
-Twitter: @SynapseSuite
-
-🙏 Acknowledgments
-Health and social care partners for domain expertise
-
-Open source community for amazing tools (scikit-learn, SHAP, XGBoost)
-
-Clinical stakeholders for valuable feedback on explainability requirements
+🙏 For visiting....
+Appreciate valuable feedbacks
