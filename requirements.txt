@@ -1,0 +1,27 @@
+# The Synapse Suite - Minimal Requirements
+# Version: 4.0
+
+# Core data science
+pandas>=1.3.0
+numpy>=1.21.0
+
+# Visualization
+matplotlib>=3.4.0
+seaborn>=0.11.0
+
+# Machine learning
+scikit-learn>=1.0.0
+xgboost>=1.5.0
+
+# Model explainability
+shap>=0.40.0
+
+# Synthetic data
+Faker>=13.0.0
+
+# Jupyter environment
+jupyter>=1.0.0
+ipykernel>=6.0.0
+
+# Utilities
+scipy>=1.7.0
